@@ -1,2 +1,10 @@
-# typing-speed-master
-An interactive web application built to measure and help improve a user's typing speed and accuracy. Developed using HTML, CSS, and JavaScript, the application features real-time character validation, dynamic visual feedback, and an automated Words Per Minute (WPM) calculator. It is designed with a modern.
+# Typing Speed Tester
+
+## Issues to Fix:
+1. **Incorrect WPM calculation** – Time tracking is not accurate.
+2. **Textarea does not disable** – Even after completing the test, users can keep typing.
+3. **UI responsiveness issues** – The layout is broken on mobile screens.
+
+## How to Contribute:
+- Fork the repository.
+- Fix the issues and submit a pull request.
